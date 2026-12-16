@@ -1,0 +1,7 @@
+.build/
+Literate.app/
+.DS_Store
+.env
+.env.*
+*.xcuserstate
+xcuserdata/

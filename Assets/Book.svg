@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2=".45" y2="1">
+      <stop stop-color="#29776e"/>
+      <stop offset="1" stop-color="#09353e"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2=".16">
+      <stop stop-color="#fff3ca"/>
+      <stop offset=".6" stop-color="#fffcf0"/>
+      <stop offset="1" stop-color="#e0cca1"/>
+    </linearGradient>
+    <path id="leaf" d="M238 493Q363 473 499 551V752Q379 677 238 691Z"/>
+  </defs>
+  <rect x="100" y="106" width="824" height="824" rx="190" fill="#102635"/>
+  <rect x="100" y="94" width="824" height="824" rx="190" fill="url(#cover)"/>
+  <rect x="106" y="100" width="812" height="812" rx="186" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="8"/>
+  <g stroke="#ffb962" stroke-width="43" stroke-linecap="round">
+    <path d="M346 375v25m83-86v114m83-176v212m83-150v114m83-53v25"/>
+  </g>
+  <path d="M214 545v188Q378 714 512 793Q646 714 810 733V545" fill="none" stroke="#db904d" stroke-width="26" stroke-linejoin="round"/>
+  <use href="#leaf" fill="url(#page)"/>
+  <use href="#leaf" fill="url(#page)" transform="translate(1024 0) scale(-1 1)"/>
+</svg>
